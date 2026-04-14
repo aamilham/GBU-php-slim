@@ -1,6 +1,10 @@
 # GBU-php-slim
 CRUD API using php slim framework and mongodb 
 
+## MONGODB Collection
+<img width="1906" height="949" alt="image" src="https://github.com/user-attachments/assets/101a4ad3-96b1-4922-bfd4-9c99e95a5a5f" />
+
+
 ## API LIST
 
 ### POST
